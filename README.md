@@ -47,7 +47,7 @@ The training is split into stages, and the app grows with each one:
 - Tab Bar
 
 **2. Networking (REST APIs)**
-- Quran Surah images API (images of the Quran pages/Surahs, not photos)
+- Quran Surah API 
 - Hadith API
 - Azkar API
 
@@ -123,7 +123,3 @@ lib/
 
 This project is part of the **NTI (National Telecommunication Institute)** Flutter training, taught by **Eng. Youssef Hadwa**.
 
-## 👤 Author
-
-**YOUR NAME**
-[GitHub](https://github.com/USERNAME)
