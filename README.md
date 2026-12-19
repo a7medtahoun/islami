@@ -1,17 +1,129 @@
-# islam_app
+<div align="center">
 
-A new Flutter project.
+**اللهم صلِّ على سيدنا محمد ﷺ**
 
-## Getting Started
+# Islami 🕌
 
-This project is a starting point for a Flutter application.
+</div>
 
-A few resources to get you started if this is your first Flutter project:
+An Islamic mobile application built with **Flutter** as part of the **NTI** training program, under the supervision of **Eng. Youssef Hadwa**.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+> 🎓 **Training project:** we are still in the training phase and building this app step by step alongside the course. So far, the first things we have built are the **Splash Screen** and the **Onboarding Screens**. More features will be added as we progress through the curriculum.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 Screenshots
+
+### Splash Screen
+
+<p align="center">
+  <img src="screenshots/splash.png" width="220" alt="Splash Screen" />
+</p>
+
+### Onboarding Screens
+
+| 1. Welcome | 2. Community | 3. Reading the Quran | 4. Praise | 5. Holy Quran Radio |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="screenshots/onboarding_1.png" width="170" /> | <img src="screenshots/onboarding_2.png" width="170" /> | <img src="screenshots/onboarding_3.png" width="170" /> | <img src="screenshots/onboarding_4.png" width="170" /> | <img src="screenshots/onboarding_5.png" width="170" /> |
+
+---
+
+## ✅ Done So Far
+
+- **Splash screen** using Flutter's native splash
+- **5-page onboarding flow** using `PageView`
+- Custom **page indicator** that reflects the current page
+- **Back / Next / Finish** navigation controls
+- Responsive sizing across different screen sizes
+- Dark theme with a gold accent color palette
+
+## 🗺️ Roadmap
+
+The training is split into stages, and the app grows with each one:
+
+**1. UI and Responsive Design**
+- Scrollable and responsive widgets
+- Bottom Navigation Bar
+- Tab Bar
+
+**2. Networking (REST APIs)**
+- Quran Surah images API (images of the Quran pages/Surahs, not photos)
+- Hadith API
+- Azkar API
+
+**3. State Management**
+- Built-in state management
+- Bloc / Cubit
+- Provider
+
+## 🛠️ Tech Stack
+
+| Category | Tools |
+| --- | --- |
+| Framework | Flutter (Dart) |
+| Navigation | [`go_router`](https://pub.dev/packages/go_router) |
+| Responsiveness | [`flutter_screenutil`](https://pub.dev/packages/flutter_screenutil) |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) (with Dart 3.10+)
+- Android Studio or VS Code with the Flutter extension
+- An emulator or a physical device
+
+### Run the project
+
+```bash
+# Clone the repository
+git clone https://github.com/USERNAME/REPO_NAME.git
+
+# Move into the project folder
+cd REPO_NAME
+
+# Install dependencies
+flutter pub get
+
+# Run the app
+flutter run
+```
+
+## 📁 Project Structure
+
+The project is organized **feature-first**. Every new feature (screen) follows the same structure:
+
+```
+lib/
+├── core/                          # Shared across the whole app
+│   ├── app_colors.dart
+│   ├── app_constants.dart
+│   ├── app_text_style.dart
+│   └── text_in_app.dart
+└── features/
+    ├── intro_screen/              # Feature: splash and onboarding
+    │   ├── presentation/          # The screen itself
+    │   │   └── intro_screen.dart
+    │   └── widgets/               # Widgets used by this feature
+    │       ├── first_screen_for_onboarding.dart
+    │       ├── second_screen_for_onboarding.dart
+    │       ├── ...
+    │       └── indicator_custom_widget.dart
+    └── <next_feature>/            # Every upcoming feature follows the same pattern
+        ├── presentation/
+        └── widgets/
+```
+
+| Folder | Purpose |
+| --- | --- |
+| `core/` | Colors, text styles, constants, and text shared by all features |
+| `features/<feature>/presentation/` | The feature's screen(s) |
+| `features/<feature>/widgets/` | Smaller widgets used by that feature's screens |
+
+## 🎓 About the Training
+
+This project is part of the **NTI (National Telecommunication Institute)** Flutter training, taught by **Eng. Youssef Hadwa**.
+
+## 👤 Author
+
+**YOUR NAME**
+[GitHub](https://github.com/USERNAME)
