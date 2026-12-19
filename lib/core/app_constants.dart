@@ -2,6 +2,8 @@ class AppConstants {
   static const String imagesPath = 'assets/images/';
   // Backgrounds
   static const String backgroundImg = '${imagesPath}background_img.png';
+  static const String islamiImg = '${imagesPath}islami_img.png';
+  static const String frameImg = '${imagesPath}Frame_img.png';
   static const String hadithBg = '${imagesPath}hadith_bg.png';
   static const String hadithCardBackGround =
       '${imagesPath}HadithCardBackGround.png';

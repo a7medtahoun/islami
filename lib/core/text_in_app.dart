@@ -2,7 +2,7 @@ class TextInApp {
   static const String welcomeToIslmiApp = "Welcome To Islmi App";
   static const String welcomeToIslami = "Welcome To Islami";
   static const String welcomeToIslamiDescription =
-      "We Are Very Excited To Have You In Our Community";
+      "We Are Very Excited To Have You In Our\nCommunity";
   static const String readingtheQuran = "Reading the Quran";
   static const String readingtheQuranDescription =
       "Read, and your Lord is the Most Generous";

@@ -11,7 +11,7 @@ class AppTextStyle {
   );
 
   static TextStyle headlineForOnboarfingPageDescription = TextStyle(
-    fontSize: AppFonts.s20,
+    fontSize: AppFonts.s16,
     fontFamily: AppFonts.fontFamily,
     fontWeight: AppFonts.w700,
     color: AppColors.primaryColor,
