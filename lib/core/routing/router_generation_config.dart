@@ -1,7 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:islam_app/core/routing/app_route.dart';
 import 'package:islam_app/features/hadethScreen/presentation/hadeth_screen.dart';
-import 'package:islam_app/features/homeScreen/presentation/home_screen.dart';
+import 'package:islam_app/features/navigation/presentation/home_screen.dart';
 import 'package:islam_app/features/introScreen/presentation/intro_screen.dart';
 import 'package:islam_app/features/radioScreen/presentation/radio_screen.dart';
 import 'package:islam_app/features/sebhaScreen/presentation/sebha_screen.dart';
@@ -18,7 +18,7 @@ class RouterGenerationConfig {
       ),
       GoRoute(
         path: AppRoute.homeScreen,
-        builder: (context, state) => const HomeScreen(),
+        builder: (context, state) => HomeScreen(),
       ),
       GoRoute(
         path: AppRoute.souraDetailsScreen,

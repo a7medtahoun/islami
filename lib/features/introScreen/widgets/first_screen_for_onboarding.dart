@@ -3,11 +3,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:islam_app/core/app_constants.dart';
 import 'package:islam_app/core/app_text_style.dart';
 import 'package:islam_app/core/text_in_app.dart';
-
-
 class FirstScreenForOnboarding extends StatelessWidget {
   const FirstScreenForOnboarding({super.key});
-
   @override
   Widget build(BuildContext context) {
     return SafeArea(
