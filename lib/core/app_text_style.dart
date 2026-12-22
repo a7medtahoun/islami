@@ -3,14 +3,14 @@ import 'package:islam_app/core/app_colors.dart';
 import 'package:islam_app/core/app_fonts.dart';
 
 class AppTextStyle {
-  static TextStyle headlineForOnboarfingPage = TextStyle(
+  static TextStyle headlineForOnboardingPage = TextStyle(
     fontSize: AppFonts.s24,
     fontFamily: AppFonts.fontFamily,
     fontWeight: AppFonts.w700,
     color: AppColors.primaryColor,
   );
 
-  static TextStyle headlineForOnboarfingPageDescription = TextStyle(
+  static TextStyle headlineForOnboardingPageDescription = TextStyle(
     fontSize: AppFonts.s16,
     fontFamily: AppFonts.fontFamily,
     fontWeight: AppFonts.w700,
@@ -35,7 +35,7 @@ class AppTextStyle {
     color: AppColors.whiteColor,
   );
   static TextStyle mostRecentlySuras = TextStyle(
-    fontSize: AppFonts.s24,
+    fontSize: AppFonts.s18,
     fontFamily: AppFonts.fontFamily,
     fontWeight: AppFonts.w700,
     color: AppColors.secondColor,

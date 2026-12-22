@@ -25,12 +25,12 @@ class SecondScreenForOnboarding extends StatelessWidget {
                   SizedBox(height: 39.75.h),
                   Text(
                     TextInApp.welcomeToIslami,
-                    style: AppTextStyle.headlineForOnboarfingPage,
+                    style: AppTextStyle.headlineForOnboardingPage,
                   ),
                   SizedBox(height: 39.75.h),
                   Text(
                     TextInApp.welcomeToIslamiDescription,
-                    style: AppTextStyle.headlineForOnboarfingPageDescription,
+                    style: AppTextStyle.headlineForOnboardingPageDescription,
                     textAlign: TextAlign.center,
                   ),
                 ],

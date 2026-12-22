@@ -39,4 +39,16 @@ class AppConstants {
   static const String lll015Img = '${imagesPath}lll015_img.png';
   static const String lll016Img = '${imagesPath}lll016_img.png';
   static const String lll017 = '${imagesPath}lll017.png';
+  static const String quranTextField = '${imagesPath}quran_text_field.png';
+  static const String numberFrame = '${imagesPath}img_sur_number_frame.png';
+
+  // icons
+  static const String iconPath = 'assets/icons';
+
+  static const String icHadeth = '$iconPath/ic_hadeth.svg';
+  static const String icRadio = '$iconPath/ic_radio.svg';
+  static const String icSebha = '$iconPath/ic_sebha.svg';
+  static const String icTime = '$iconPath/ic_time.svg';
+  static const String icQuran = '$iconPath/quran.svg';
+  static const String svgrepo = '$iconPath/quran-svgrepo.svg';
 }

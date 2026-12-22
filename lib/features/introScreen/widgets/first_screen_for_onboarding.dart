@@ -21,7 +21,7 @@ class FirstScreenForOnboarding extends StatelessWidget {
                 child: Image.asset(AppConstants.frameImg, fit: BoxFit.contain),
               ),
               SizedBox(height: 117.13.h),
-              Text(TextInApp.welcomeToIslmiApp,style: AppTextStyle.headlineForOnboarfingPage,),
+              Text(TextInApp.welcomeToIslmiApp,style: AppTextStyle.headlineForOnboardingPage,),
             ],
           ),
         ),

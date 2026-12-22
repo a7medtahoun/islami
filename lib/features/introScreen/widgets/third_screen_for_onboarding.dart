@@ -25,12 +25,12 @@ class ThirdScreenForOnboarding extends StatelessWidget {
               SizedBox(height: 50.5.h),
               Text(
                 TextInApp.readingtheQuran,
-                style: AppTextStyle.headlineForOnboarfingPage,
+                style: AppTextStyle.headlineForOnboardingPage,
               ),
               SizedBox(height: 50.5.h),
               Text(
                 TextInApp.readingtheQuranDescription,
-                style: AppTextStyle.headlineForOnboarfingPageDescription,
+                style: AppTextStyle.headlineForOnboardingPageDescription,
                 textAlign: TextAlign.center,
               ),
             ],

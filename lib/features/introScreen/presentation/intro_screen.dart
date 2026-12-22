@@ -92,7 +92,7 @@ class _IntroScreenState extends State<IntroScreen> {
                   behavior: HitTestBehavior.opaque,
                   onTap: () {
                     if (index == 4) {
-                      context.go('/homeScreen');
+                      context.go('/mainlayout');
                     } else {
                       controller.nextPage(
                         duration: const Duration(milliseconds: 300),

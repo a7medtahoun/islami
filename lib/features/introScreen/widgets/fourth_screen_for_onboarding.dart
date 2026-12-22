@@ -25,12 +25,12 @@ class FourthScreenForOnboarding extends StatelessWidget {
               SizedBox(height: 41.25.h),
               Text(
                 TextInApp.bearish,
-                style: AppTextStyle.headlineForOnboarfingPage,
+                style: AppTextStyle.headlineForOnboardingPage,
               ),
               SizedBox(height: 41.25.h),
               Text(
                 TextInApp.bearishDescription,
-                style: AppTextStyle.headlineForOnboarfingPageDescription,
+                style: AppTextStyle.headlineForOnboardingPageDescription,
                 textAlign: TextAlign.center,
               ),
             ],

@@ -25,12 +25,12 @@ class FifthScreenForOnboarding extends StatelessWidget {
               SizedBox(height: 41.25.h),
               Text(
                 TextInApp.holyQuranRadio,
-                style: AppTextStyle.headlineForOnboarfingPage,
+                style: AppTextStyle.headlineForOnboardingPage,
               ),
               SizedBox(height: 41.25.h),
               Text(
                 TextInApp.holyQuranRadioDescription,
-                style: AppTextStyle.headlineForOnboarfingPageDescription,
+                style: AppTextStyle.headlineForOnboardingPageDescription,
                 textAlign: TextAlign.center,
               ),
             ],

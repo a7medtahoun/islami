@@ -22,9 +22,9 @@ An Islamic mobile application built with **Flutter** as part of the **NTI** trai
 
 ### Onboarding Screens
 
-| 1. Welcome | 2. Community | 3. Reading the Quran | 4. Praise | 5. Holy Quran Radio |
+| 1. Welcome | 2. Community | 3. Reading the Quran | 4. Praise | 5. Holy Quran Radio | 6. Quran Screen
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="screenshots/onboarding_1.png" width="170" /> | <img src="screenshots/onboarding_2.png" width="170" /> | <img src="screenshots/onboarding_3.png" width="170" /> | <img src="screenshots/onboarding_4.png" width="170" /> | <img src="screenshots/onboarding_5.png" width="170" /> |
+| <img src="screenshots/onboarding_1.png" width="170" /> | <img src="screenshots/onboarding_2.png" width="170" /> | <img src="screenshots/onboarding_3.png" width="170" /> | <img src="screenshots/onboarding_4.png" width="170" /> | <img src="screenshots/onboarding_5.png" width="170" /> | <img src="screenshots/quranScreen.png" alt="Quran Screen" width="300"/>
 
 ---
 
